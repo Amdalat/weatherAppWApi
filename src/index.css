@@ -1,0 +1,159 @@
+body{
+  background: linear-gradient(to right, hsl(240, 78%, 9%), hsl(240, 51%, 32%));
+  margin: 10px auto;
+  padding: 5px 20px;
+  border: 2px solid rgb(186, 186, 186);
+  border-radius: 10px;
+  max-width: 1400px;
+  /* height: 93vh; */
+}
+
+nav{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 10px;
+}
+
+.logo{
+  background: linear-gradient(to right, white, blue);
+  -webkit-background-clip: text; 
+  -webkit-text-fill-color: transparent; 
+  display: inline-block; 
+  transform: scaleX(1.2);
+  margin-left: 20px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.logo span{
+  background: linear-gradient(to left, white, blue);
+  -webkit-background-clip: text; 
+  -webkit-text-fill-color: transparent; 
+  display: inline-block; 
+}
+
+.gitbtn{
+  font-size: 40px;
+  background-color: transparent;
+  border: none;
+  color: white;
+}
+
+.dropdown{
+  width: 98%;
+  margin: 0 10px;
+  height: 40px;
+  padding: 10px;
+}
+
+.tcard{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.subhead{
+  color: aqua;
+  margin-top: -10px;
+}
+
+.title{
+  color: rgb(186, 186, 186);
+}
+
+.sbs{
+  display: flex;
+  justify-content: space-evenly;
+  width: 100%;
+  gap: 2%;
+}
+
+.sbsicon{
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.stcard{
+  text-align: center;
+  width: 170px;
+  display: flex;
+  flex-direction: column;
+}
+
+.stcardi{
+  width: fit-content;
+}
+
+.stcard h3{
+  color: white;
+  font-size: 1.5rem;
+  margin: 10px;
+}
+
+.stcard p{
+  color: rgb(186, 186, 186);
+  margin: 10px;
+  font-size: 1.2rem;
+}
+.rstcard p{
+  margin: 20px 0;
+}
+
+.htcard{
+  background-color: rgba(128, 128, 128, 0.386);
+  border-radius: 10px;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100px;
+}
+
+.htcard:hover{
+  background-color: rgba(128, 128, 128, 0.696);
+  transition: ease-in-out 0.3s;
+}
+
+.icard{
+  width: 600px;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row;
+  flex-wrap: wrap;
+  padding: 0 30px;
+  text-align: left;
+  margin: 2px 10px;
+}
+
+.ssicard{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: left;
+  color: white;
+  gap: 10px;
+}
+
+.ssicard h4{
+  margin: 10px;
+}
+
+.sstcard{
+  width: 200px; 
+  display: flex;
+  align-items: center;
+  color: white;
+}
+
+
+
+.bisect{
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 50px;
+}
